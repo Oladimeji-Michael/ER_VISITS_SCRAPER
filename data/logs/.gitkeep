@@ -1,0 +1,3 @@
+# Placeholder for data/logs directory
+# This file ensures the directory structure is preserved in git
+# Data files are gitignored but directories are kept

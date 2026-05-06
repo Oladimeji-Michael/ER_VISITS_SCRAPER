@@ -1,0 +1,48 @@
+# Data files (keep data out of version control)
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.json
+data/cleaned/*.xlsx
+data/reports/*
+data/logs/*
+data/documentation/*
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+temp_download.*
+test.xlsx
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+!data/reports/.gitkeep
+!data/logs/.gitkeep
+!data/documentation/.gitkeep

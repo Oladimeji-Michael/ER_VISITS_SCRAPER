@@ -1,0 +1,23 @@
+{
+  "outlier_threshold": 3.0,
+  "zero_suspicion_level": "high",
+  "min_quality_score": 75,
+  "auto_fix_duplicates": false,
+  "require_user_approval": true,
+  "validation_checks": {
+    "missing_values": true,
+    "zero_values": true,
+    "outliers": true,
+    "duplicates": true,
+    "negatives": true,
+    "state_coverage": true,
+    "quarter_completeness": true,
+    "data_types": true
+  },
+  "expected_ranges": {
+    "GA": {"min": 150000, "max": 300000},
+    "NC": {"min": 180000, "max": 350000},
+    "AR": {"min": 40000, "max": 80000},
+    "MS": {"min": 40000, "max": 70000}
+  }
+}

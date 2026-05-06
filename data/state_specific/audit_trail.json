@@ -1,0 +1,31 @@
+{
+  "execution_time": "2026-04-27T21:35:52.120530",
+  "total_states": 2,
+  "successful": 0,
+  "failed": 2,
+  "skipped": 0,
+  "results": [
+    {
+      "state": "NC",
+      "state_name": "North Carolina",
+      "status": "failed",
+      "return_code": 1,
+      "duration_seconds": 8.606103,
+      "start_time": "2026-04-27T21:35:37.067792",
+      "end_time": "2026-04-27T21:35:45.673895",
+      "stdout": null,
+      "stderr": null
+    },
+    {
+      "state": "GA",
+      "state_name": "Georgia",
+      "status": "failed",
+      "return_code": 1,
+      "duration_seconds": 6.432204,
+      "start_time": "2026-04-27T21:35:45.686992",
+      "end_time": "2026-04-27T21:35:52.119196",
+      "stdout": null,
+      "stderr": null
+    }
+  ]
+}

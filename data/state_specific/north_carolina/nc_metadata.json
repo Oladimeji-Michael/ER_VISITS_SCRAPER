@@ -1,0 +1,22 @@
+{
+  "source_url": "https://ncdetect.org/annual-ed-visit-trends/",
+  "scrape_date": "2026-04-28T13:21:43.069294",
+  "scraper_version": "1.0.0",
+  "state": "North Carolina",
+  "state_code": "NC",
+  "counties_found": 1,
+  "counties_expected": 1,
+  "years_covered": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "total_records": 2940,
+  "issues": [],
+  "data_quality_score": 100,
+  "missing_counties": []
+}
